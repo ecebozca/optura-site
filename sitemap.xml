@@ -3,8 +3,26 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://opturaai.co/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://opturaai.co/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://opturaai.co/es.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://opturaai.co/ca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opturaai.co/"/>
+  </url>
+  <url>
+    <loc>https://opturaai.co/es.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opturaai.co/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://opturaai.co/es.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://opturaai.co/ca.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opturaai.co/"/>
+  </url>
+  <url>
+    <loc>https://opturaai.co/ca.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opturaai.co/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://opturaai.co/es.html"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://opturaai.co/ca.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://opturaai.co/"/>
   </url>
   <url>
